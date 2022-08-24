@@ -83,6 +83,7 @@ class NestedConvertHelper{
 ### 이미지 게시 전략
 1. 파일 업로드 모듈을 만듭니다.
 2. FileUnits 이용합니다.
+3. 캐시를 이용하여 속도를 개선한다. (ResourceHandlerRegistry)
 
 ### 게시글 등록시 제약 조건 전략
 1. 어노테이션을 이용합니다.(@NotBlank, @NotNull 등)
